@@ -71,13 +71,13 @@
 <!-- STATS-START -->
 <div align="center">
 
-<img src="https://img.shields.io/badge/Projects-111-247bff?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Projects" />
-<img src="https://img.shields.io/badge/Commits-1%2C341-ff354f?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Commits" />
+<img src="https://img.shields.io/badge/Projects-112-247bff?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Projects" />
+<img src="https://img.shields.io/badge/Commits-1%2C344-ff354f?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Commits" />
 <img src="https://img.shields.io/badge/Stars-8-e3b341?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Stars" />
 <img src="https://img.shields.io/badge/Followers-2-8957e5?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Followers" />
 
 <img src="https://img.shields.io/badge/Python-64.4%25-3776AB?style=for-the-badge&labelColor=0d1117&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Jupyter%20Notebook-25.7%25-DA5B0B?style=for-the-badge&labelColor=0d1117&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
+<img src="https://img.shields.io/badge/Jupyter%20Notebook-25.6%25-DA5B0B?style=for-the-badge&labelColor=0d1117&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
 <img src="https://img.shields.io/badge/C%2B%2B-3.7%25-F34B7D?style=for-the-badge&labelColor=0d1117&logo=cplusplus&logoColor=white" alt="C++" />
 <img src="https://img.shields.io/badge/Cython-3.4%25-C9A227?style=for-the-badge&labelColor=0d1117" alt="Cython" />
 <img src="https://img.shields.io/badge/JavaScript-1.4%25-D4B800?style=for-the-badge&labelColor=0d1117&logo=javascript&logoColor=white" alt="JavaScript" />
@@ -85,7 +85,7 @@
 <img src="https://img.shields.io/badge/C-0.6%25-555555?style=for-the-badge&labelColor=0d1117&logo=c&logoColor=white" alt="C" />
 <img src="https://img.shields.io/badge/CSS-0.2%25-563D7C?style=for-the-badge&labelColor=0d1117&logo=css3&logoColor=white" alt="CSS" />
 
-<img src="https://img.shields.io/badge/Last%20Push-doodlevibe%20%7C%2021%20Dec%202026%2C%2012%3A56%20PM%20IST-30363d?style=for-the-badge&labelColor=0d1117&logo=clockify&logoColor=white" alt="Last Push" />
+<img src="https://img.shields.io/badge/Last%20Push---GLYPHMOTION%20%7C%2021%20Dec%202026%2C%2010%3A10%20PM%20IST-30363d?style=for-the-badge&labelColor=0d1117&logo=clockify&logoColor=white" alt="Last Push" />
 
 </div>
 <!-- STATS-END -->
