@@ -105,6 +105,26 @@
 </div>
 
 ---
+## 🏆 Kaggle Achievements
+
+<p align="center">
+  <img src="kaggle-badges.webp" alt="Kaggle Achievements" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://www.kaggle.com/suryaomar">
+    <img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+  </a>
+</p>
+
+**Achievements:**
+- 🏅 1 Year on Kaggle
+- 🐍 Python Coder
+- 🧠 Model Creator
+- 🔗 Linked Model Creator
+- 👥 Kaggle Community Member
+- 🌙 Vampire (Dark Mode)
+
 
 ## 🌐 Connect With Me
 
